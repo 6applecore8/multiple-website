@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --bg: #ede8de;
+  --bg-secondary: #d8d0c0;
+  --panel: rgba(255, 251, 244, 0.82);
+  --panel-strong: linear-gradient(160deg, rgba(255, 251, 244, 0.94), rgba(243, 235, 223, 0.9));
+  --line: rgba(94, 75, 53, 0.16);
+  --line-strong: rgba(94, 75, 53, 0.3);
+  --text-strong: #251b12;
+  --text-soft: #5f5447;
+  --text-faint: #887a67;
+  --shadow:
+    0 24px 48px rgba(56, 36, 17, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.55);
+  --font-sans: 'Manrope', 'Segoe UI', sans-serif;
+  --font-display: 'Fraunces', Georgia, serif;
+  font-family: var(--font-sans);
+  color: var(--text-strong);
+  background:
+    radial-gradient(circle at top left, rgba(255, 244, 224, 0.8), transparent 28%),
+    radial-gradient(circle at right center, rgba(181, 204, 199, 0.28), transparent 24%),
+    linear-gradient(180deg, var(--bg), var(--bg-secondary));
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.55;
+  font-weight: 500;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(255, 244, 224, 0.8), transparent 28%),
+    radial-gradient(circle at right center, rgba(181, 204, 199, 0.28), transparent 24%),
+    linear-gradient(180deg, var(--bg), var(--bg-secondary));
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(69, 56, 41, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(69, 56, 41, 0.025) 1px, transparent 1px);
+  background-size: 40px 40px;
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.45), transparent 82%);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
